@@ -1,6 +1,6 @@
-### BANK ACCOUNT MANAGER
+# BANK ACCOUNT MANAGER
 
-# first project in JS
+### first project in JS
 
 - modules to download readline-sync
 
